@@ -1,4 +1,6 @@
 Welcome to the Nodejs_API_MonogDB wiki!
+* git clone https://github.com/HimanshuP90/Nodejs_API_MonogDB.git
+* cd Nodejs_API_MonogDB
 * npm install
 * npm start
 * then open postman for request api and see result
