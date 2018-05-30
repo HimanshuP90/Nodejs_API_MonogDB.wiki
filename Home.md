@@ -4,10 +4,14 @@ Welcome to the Nodejs_API_MonogDB wiki!
 * then open postman for request api and see result
   
 ***
-* for watching database in your local system: opne terminal ctr+alt+t
+# For watching database in your local system: 
+
+* opne terminal ctr+alt+t
 * type **mongo**
 * show dbs;
 * use **nodejsAPI**
 * show collections;
+***
+
 * db.notes.find().pretty();
 
